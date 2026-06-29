@@ -1,0 +1,10 @@
+streamlit
+ollama
+faiss-cpu
+sentence-transformers
+PyMuPDF
+python-docx
+nltk
+numpy
+scikit-learn
+rank-bm25
